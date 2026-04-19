@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Form</title>
+    <link rel="icon" href="images/cat1.png" type="image/png" />
+  </head>
+
+  <body>
+    <img src="images/boy.png" alt="boy" width="40" />
+    <h3>Contact Us</h3>
+    <p>Let's build something extraordinary</p>
+    
+    <form >
+      <!-- Name -->
+      <label for="name">Full Name:</label><br />
+      <input
+        type="text"
+        id="name"
+        name="name"
+        placeholder="Enter your full name"
+        required
+      /><br /><br />
+
+      <!-- Phone -->
+      <label for="phone">Phone Number:</label><br />
+      <input
+        type="tel"
+        id="phone"
+        name="phone"
+        placeholder="+1 234 567 8900"
+        required
+      /><br /><br />
+
+      <!-- Email -->
+      <label for="email">Email Address:</label><br />
+      <input
+        type="email"
+        id="email"
+        name="email"
+        placeholder="example@email.com"
+        required
+      /><br /><br />
+
+      <!-- Type -->
+      <label for="Gender">Gender:</label><br />
+      <select id="Gender" name="Gender" required>
+        <option value="">-- Select a Gender --</option>
+        <option value="general">Man</option>
+        <option value="support">Woman</option>
+      </select>
+      <br /><br />
+
+      <!-- Age (min=18, max=100) -->
+      <label for="age">Age:</label>
+      <br />
+      <input
+        type="number"
+        id="age"
+        name="age"
+        min="18"
+        max="100"
+        placeholder="18 : 100"
+        required
+      />
+      <br /><br />
+
+      <!-- Message (maxlength=500) -->
+      <label for="message">Message:</label><br />
+      <textarea
+        id="message"
+        name="message"
+        rows="5"
+        cols="40"
+        maxlength="500"
+        placeholder="Write your message here… (max 500 characters)"
+        required
+      ></textarea
+      ><br /><br />
+
+      <!-- Submit -->
+      <button type="submit">Send</button>
+      <button type="reset">Clear</button>
+    </form>
+  </body>
+</html>
